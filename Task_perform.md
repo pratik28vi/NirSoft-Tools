@@ -292,17 +292,4 @@ All work was done only on my own network, with permitted websites and public tes
 
 ---
 
-## Appendix: Viva Preparation
 
-1. **What is NirSoft?** A set of free, small Windows utilities, many for networking and system information.
-2. **IP vs. MAC address?** An IP address is a logical, changeable address used for routing; a MAC address is a hardware address of the adapter used on the local network.
-3. **What is a TCP port?** A numbered endpoint that identifies a service on a device.
-4. **TCP vs. UDP?** TCP is connection‑based and reliable; UDP is connectionless and faster but has no delivery guarantee.
-5. **What is DNS?** The system that translates domain names into IP addresses.
-6. **What is a network adapter?** The hardware or virtual component that connects a device to a network.
-7. **What is network traffic monitoring?** Observing and analysing packets and connections on a network.
-8. **Purpose of CurrPorts?** To show open TCP/UDP ports and which process uses each.
-9. **How does Wireless Network Watcher identify devices?** It scans the local network and reads the IP and MAC addresses and names that devices respond with.
-10. **Ping vs. packet capture?** Ping actively tests whether a host responds; packet capture passively records the traffic passing through an adapter.
-11. **What is a listening port?** A port where a program waits for incoming connections.
-12. **Why is monitoring important in cybersecurity?** It reveals unauthorised devices, suspicious connections and abnormal activity early.
